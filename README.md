@@ -100,12 +100,3 @@ Run the complete test suite (27 tests covering field/curve math, RFC 6979 Append
 python -m unittest discover -s tests -v
 
 ```
-
-```
-
-Commit and push it to `main`:
-```fish
-git add README.md
-git commit -m "docs: add project README with usage and test instructions"
-git push origin main
-```
